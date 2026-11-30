@@ -1944,7 +1944,7 @@
                         </div>
                     </div>
                     <div class="news-card-body">
-                        <a class="card-link" href="news-wuwatappo.html"><h3 class="news-title" data-i18n="news_wuwa_title">鳴潮 卓上ペット「Wuwa Tappo」配信開始</h3></a>
+                        <a class="card-link" href="news-wuwatappo.html"><h3 class="news-title" data-i18n="news_wuwa_title">鳴潮 デスクトップマスコット「Wuwa Tappo」配信開始</h3></a>
                         <p class="news-excerpt" data-i18n="news_wuwa_excerpt">『鳴潮』の全キャラクターがデスクトップで動く「Wuwa Tappo」が配信開始。入手方法と公式ダウンロード先をまとめました。</p>
                         <div class="news-card-footer">
                             <span class="news-category-label"><i class="fas fa-tag"></i> <span data-i18n="news_cate_tool">ツール</span></span>
@@ -2200,10 +2200,10 @@
                     <div class="site-card-content" data-page-node-id="bFKc1oFQQAGUuiaG1h0Tis">
                         <a class="card-link" href="bilibili-guide.html"><h3 class="site-card-title" data-page-node-id="CBJWKfYsQtIOedyro5EZYC">
                             <div class="card-icon" style="background:#e0f7ff;color:#00a1d6;" data-page-node-id="aC2AAOgy0ahnP4oQ9XuMTU"><i class="fas fa-book-open" data-page-node-id="RzHJ2OoJFBXtNdkFuazq2u"></i></div>
-                            <span data-i18n="tut_bili_card_title" data-page-node-id="RiHPQwCkZkBdJWYYmnOdin">Bilibiliの使い方ガイド</span>
+                            <span data-i18n="tut_bili_card_title" data-page-node-id="RiHPQwCkZkBdJWYYmnOdin">Bilibiliの登録方法ガイド</span>
                         </h3></a>
                         <div class="card-footer" data-page-node-id="iR4MSrSWD9cweLqzUSTRCE">
-                            <span class="site-card-tag" data-i18n="tut_bili_card_tag" data-page-node-id="0C066cMeHsFoaHpX4sqxRz">使い方ガイド</span>
+                            <span class="site-card-tag" data-i18n="tut_bili_card_tag" data-page-node-id="0C066cMeHsFoaHpX4sqxRz">登録ガイド</span>
                             <span class="card-arrow" data-page-node-id="PrcE7LtjmzUCaQTt5TIRVg"><i class="fas fa-chevron-right" data-page-node-id="aljd68K6ToHBB5Hw1jPEAc"></i></span>
                         </div>
                     </div>
@@ -2556,7 +2556,7 @@
                 <div class="ap-col">
                     <h3 class="ap-head" data-i18n="ap_news">ニュース</h3>
                     <ul class="ap-list">
-                        <li><a href="news-wuwatappo.html">鳴潮 卓上ペット Wuwa Tappo</a></li>
+                        <li><a href="news-wuwatappo.html">鳴潮 デスクトップマスコット Wuwa Tappo</a></li>
                         <li><a href="news-lawson-ananta.html">ローソン × 異環</a></li>
                         <li><a href="news-endfield-uniqlo.html">終末地 × UNIQLO</a></li>
                         <li><a href="news-wuthering-concert.html">鳴潮 ライブコンサート</a></li>
@@ -2633,7 +2633,7 @@
                 news_wwlive_excerpt: '鳴潮「致予新世界」ライブコンサートがBilibiliに独占配信されました。いつでもフル回放をご覧いただけます。',
                 news_lsnet_title: 'ローソン × 異環 コラボ開催中',
                 news_lsnet_excerpt: 'ローソンと『異環』のコラボが開催中。期間は2026年10月12日〜2027年1月3日。詳細は公式のお知らせにて。',
-                news_wuwa_title: '鳴潮 卓上ペット「Wuwa Tappo」配信開始',
+                news_wuwa_title: '鳴潮 デスクトップマスコット「Wuwa Tappo」配信開始',
                 news_wuwa_excerpt: '『鳴潮』の全キャラクターがデスクトップで動く「Wuwa Tappo」が配信開始。入手方法と公式ダウンロード先をまとめました。',
                 news_cate_tool: 'ツール',
                 news_readmore: '続きを読む',
@@ -2695,9 +2695,9 @@
                 game_ananta_tag: '超自然都市RPG',
                 game_mica_tag: '少女前線2',
                 // tutorial card
-                tut_bili_card_title: 'Bilibiliの使い方ガイド',
+                tut_bili_card_title: 'Bilibiliの登録方法ガイド',
                 tut_bili_card_desc: 'Bilibiliの基本的な使い方をわかりやすくまとめたガイドです。アカウント登録から動画視聴まで解説しています。',
-                tut_bili_card_tag: '使い方ガイド',
+                tut_bili_card_tag: '登録ガイド',
                 // about
                 about_title: 'サイト紹介',
                 about_subtitle: '中国ウェブサービス総合ガイド',
@@ -2839,9 +2839,9 @@
                 game_ananta_tag: 'Urban Open-World RPG',
                 game_mica_tag: 'GF2',
                 // tutorial card
-                tut_bili_card_title: 'How to Use Bilibili',
+                tut_bili_card_title: 'How to Register for Bilibili',
                 tut_bili_card_desc: 'A beginner-friendly guide to using Bilibili. Covers account registration, video browsing, and more.',
-                tut_bili_card_tag: 'How-to Guide',
+                tut_bili_card_tag: 'Registration Guide',
                 // about
                 about_title: 'About This Site',
                 about_subtitle: 'Comprehensive Guide to Chinese Web Services',
