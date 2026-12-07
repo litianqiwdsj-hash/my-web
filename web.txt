@@ -1152,6 +1152,11 @@
             align-items: center;
             gap: 8px;
             flex-wrap: wrap;
+            background: rgba(10, 14, 28, 0.58);
+            -webkit-backdrop-filter: blur(4px);
+            backdrop-filter: blur(4px);
+            padding: 5px 10px;
+            border-radius: 20px;
         }
 
         .news-platform-tag {
@@ -1933,6 +1938,26 @@
             <p class="section-subtitle" data-i18n="sec_news_sub" data-page-node-id="QS6JS8CwOZ8rnieoyqPFT8">各プラットフォームの注目ニュース・限定情報を随時更新</p>
             <div class="news-grid" data-page-node-id="AZv3GPIR1AIohM8h3CBwEX">
 
+                <!-- Article: ENDFIELD ECHOES Concert -->
+                <div class="news-card" data-news="news_echoes">
+                    <div class="news-card-header" style="position:relative;">
+                        <img src="efmusic.jpg" alt="明日方舟：終末地 特別公演 镌宇留声" style="width:100%;height:160px;object-fit:cover;border-radius:14px 14px 0 0;display:block;">
+                        <div class="news-meta" style="position:absolute;bottom:10px;left:14px;">
+                            <span class="news-platform-tag bilibili"><i class="fas fa-video"></i> Bilibili</span>
+                            <span class="news-badge-new">NEW</span>
+                            <span class="news-date">2027.01.01</span>
+                        </div>
+                    </div>
+                    <div class="news-card-body">
+                        <a class="card-link" href="news-endfield-echoes.html"><h3 class="news-title" data-i18n="news_echoes_title">終末地 特別公演「镌宇留声」開催</h3></a>
+                        <p class="news-excerpt" data-i18n="news_echoes_excerpt">『明日方舟：終末地』の特別公演が2027年1月1日〜3日に上海で開催。全6公演、チケットはBilibiliアプリ限定。</p>
+                        <div class="news-card-footer">
+                            <span class="news-category-label"><i class="fas fa-tag"></i> <span data-i18n="news_cate_event">イベント</span></span>
+                            <span class="news-read-more" data-news="news_echoes"><span data-i18n="news_readmore">続きを読む</span> <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+
                 <!-- Article: Wuthering Waves Desktop Pet Wuwa Tappo -->
                 <div class="news-card" data-news="news_wuwa">
                     <div class="news-card-header" style="position:relative;">
@@ -2556,6 +2581,7 @@
                 <div class="ap-col">
                     <h3 class="ap-head" data-i18n="ap_news">ニュース</h3>
                     <ul class="ap-list">
+                        <li><a href="news-endfield-echoes.html">終末地 特別公演 镌宇留声</a></li>
                         <li><a href="news-wuwatappo.html">鳴潮 デスクトップマスコット Wuwa Tappo</a></li>
                         <li><a href="news-lawson-ananta.html">ローソン × 異環</a></li>
                         <li><a href="news-endfield-uniqlo.html">終末地 × UNIQLO</a></li>
@@ -2636,6 +2662,8 @@
                 news_wuwa_title: '鳴潮 デスクトップマスコット「Wuwa Tappo」配信開始',
                 news_wuwa_excerpt: '『鳴潮』の全キャラクターがデスクトップで動く「Wuwa Tappo」が配信開始。入手方法と公式ダウンロード先をまとめました。',
                 news_cate_tool: 'ツール',
+                news_echoes_title: '終末地 特別公演「镌宇留声」開催',
+                news_echoes_excerpt: '『明日方舟：終末地』の特別公演が2027年1月1日〜3日に上海で開催。全6公演、チケットはBilibiliアプリ限定。',
                 news_readmore: '続きを読む',
                 sec_allpages: '全ページ一覧',
                 sec_allpages_sub: 'サービス・ゲーム・ニュースをまとめて一覧できます',
@@ -2780,6 +2808,8 @@
                 news_wuwa_title: 'Wuthering Waves Desktop Pet "Wuwa Tappo" Now Available',
                 news_wuwa_excerpt: 'Wuwa Tappo brings every Wuthering Waves character to your desktop. Here is how to unlock them, and where to download it.',
                 news_cate_tool: 'Tool',
+                news_echoes_title: 'Arknights: Endfield Special Concert "ENDFIELD ECHOES"',
+                news_echoes_excerpt: 'The Endfield special concert runs Jan 1-3, 2027 in Shanghai: six performances, tickets via the Bilibili app only.',
                 news_readmore: 'Read more',
                 sec_allpages: 'All pages',
                 sec_allpages_sub: 'Browse every service, game and news page on the site',
@@ -3206,7 +3236,7 @@
             const PAGE_MAP = {
                 tutorial: { bilibili_guide: 'bilibili-guide.html' },
                 game: { mihoyo: 'game-mihoyo.html', kuro: 'game-kuro.html', hypergryph: 'game-hypergryph.html', ananta: 'game-ananta.html', mica: 'game-mica.html' },
-                news: { news_efut: 'news-endfield-uniqlo.html', news_wwlive: 'news-wuthering-concert.html', news_lsnet: 'news-lawson-ananta.html', news_wuwa: 'news-wuwatappo.html' },
+                news: { news_efut: 'news-endfield-uniqlo.html', news_wwlive: 'news-wuthering-concert.html', news_lsnet: 'news-lawson-ananta.html', news_wuwa: 'news-wuwatappo.html', news_echoes: 'news-endfield-echoes.html' },
                 site: {
                     bilibili: 'bilibili-guide.html',
                     douyin: 'site-douyin.html',
